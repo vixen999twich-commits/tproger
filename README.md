@@ -1,5 +1,5 @@
 [index.html](https://github.com/user-attachments/files/28004566/index.html)
-# tproger[19.05.2026 13:52] .: <!DOCTYPE html>
+# ООО ПК Инженерные Решения [19.05.2026 13:52] .: <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
